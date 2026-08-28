@@ -1,0 +1,13 @@
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+state.json
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/

@@ -1,0 +1,33 @@
+{
+  "name": "qa-assessment-playwright",
+  "version": "1.0.0",
+  "description": "Playwright test automation assessment project",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cross-env PLAYWRIGHT_ENV=staging TEST_USER=user1 npx playwright test",
+    "test:dev": "npx cross-env PLAYWRIGHT_ENV=dev npx playwright test",
+    "test:staging": "npx cross-env PLAYWRIGHT_ENV=staging npx playwright test",
+    "test:prod": "npx cross-env PLAYWRIGHT_ENV=prod npx playwright test",
+    "test:user1": "npx cross-env PLAYWRIGHT_ENV=staging TEST_USER=user1 npx playwright test",
+    "test:user2": "npx cross-env PLAYWRIGHT_ENV=staging TEST_USER=user2 npx playwright test",
+    "test:user1:dev": "npx cross-env PLAYWRIGHT_ENV=dev TEST_USER=user1 npx playwright test",
+    "test:user1:staging": "npx cross-env PLAYWRIGHT_ENV=staging TEST_USER=user1 npx playwright test",
+    "test:user1:prod": "npx cross-env PLAYWRIGHT_ENV=prod TEST_USER=user1 npx playwright test",
+    "test:user2:dev": "npx cross-env PLAYWRIGHT_ENV=dev TEST_USER=user2 npx playwright test",
+    "test:user2:staging": "npx cross-env PLAYWRIGHT_ENV=staging TEST_USER=user2 npx playwright test",
+    "test:user2:prod": "npx cross-env PLAYWRIGHT_ENV=prod TEST_USER=user2 npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^24.13.3",
+    "cross-env": "^10.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "typescript": "^7.0.2"
+  }
+}
